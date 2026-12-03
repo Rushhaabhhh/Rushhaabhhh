@@ -1,107 +1,72 @@
-# 💫 About Me :
-🔭 Building innovative systems with a focus on **scalable system designs** and **advanced production techniques**. </br>
-🌱 Mastering **Core JavaScript, Next.js**, and **Django** while contributing to **open-source communities**. </br>
-🎓 A second-year CS student passionate about **software architecture, smart contracts**, and **Web3**, with a growing expertise in Advanced Web Development, **Solidity** and decentralized technologies.
-<br/>
-📄<a href="https://drive.google.com/file/d/1AJ98N-gX65ErBCdmGEIMAsQdeKhQCNFR/view?usp=sharing" style="text-decoration: underline; color: inherit;" onmouseover="this.style.color='#00ffff'" onmouseout="this.style.color='inherit'"> <b>Check out my Resume</b></a>
+<p align="center">
+  <img src="assets/profile-header.svg" alt="Rushabh — building thoughtful software, one idea at a time" width="100%" />
+</p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="200px"/>
+  <a href="https://www.linkedin.com/in/rushabhmistry1610"><img src="https://img.shields.io/badge/LinkedIn-172334?style=for-the-badge&amp;logo=linkedin&amp;logoColor=81e6d9" alt="LinkedIn" /></a>
+  <a href="mailto:rushabhmistry@gmail.com"><img src="https://img.shields.io/badge/Email-172334?style=for-the-badge&amp;logo=gmail&amp;logoColor=81e6d9" alt="Email" /></a>
+  <a href="https://drive.google.com/file/d/1AJ98N-gX65ErBCdmGEIMAsQdeKhQCNFR/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-172334?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=81e6d9" alt="Resume" /></a>
 </p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Rushhaabhhh&label=Profile%20views&color=0e75b6&style=social" alt="Rushhaabhhh" />
+<p align="center"><strong>Software engineering &nbsp;·&nbsp; Intelligent systems &nbsp;·&nbsp; Open source</strong></p>
+
+---
+
+### A little about me
+
+I'm Rushabh, a computer science student who enjoys turning ideas into useful products and understanding the systems behind them. I like working across the stack—from a thoughtful interface to the APIs, data, and infrastructure that make it work.
+
+Lately, I've been exploring **AI agents and evaluation**, **scalable application architecture**, and **Web3**. I learn best by building, experimenting, and sharing what I find along the way.
+
+### Selected work
+
+| Project | The idea | Explore |
+| :--- | :--- | :--- |
+| **Confidence Gating Evaluation** | An empirical study of confidence gating as an AI oversight mechanism. | [View repository ↗](https://github.com/Rushhaabhhh/confidence-gating-evaluation) |
+| **Job Search System** | Agentic search that brings together semantic understanding and deterministic filtering. | [View repository ↗](https://github.com/Rushhaabhhh/Job-Search-System) |
+| **Symbi-OS** | Exploring how knowledge graphs and AI can connect industrial waste producers with upcyclers. | [View repository ↗](https://github.com/Rushhaabhhh/Symbi-OS) |
+| **Solana Learning** | Notes and code from exploring Solana development. | [View repository ↗](https://github.com/Rushhaabhhh/Solana-Learning) |
+
+<p align="right"><a href="https://github.com/Rushhaabhhh?tab=repositories">Explore all repositories →</a></p>
+
+### The toolkit
+
+<p><strong>Languages</strong><br/>
+  <img src="https://img.shields.io/badge/TypeScript-172334?style=flat-square&amp;logo=typescript&amp;logoColor=7db8ff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-172334?style=flat-square&amp;logo=javascript&amp;logoColor=f7df1e" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-172334?style=flat-square&amp;logo=python&amp;logoColor=8fc7f5" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-172334?style=flat-square&amp;logo=openjdk&amp;logoColor=ffffff" alt="Java" />
+  <img src="https://img.shields.io/badge/Solidity-172334?style=flat-square&amp;logo=solidity&amp;logoColor=c6c5ff" alt="Solidity" />
 </p>
 
-# 💻 Technical Skills :
-<div align="center">
-  
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
+<p><strong>Web &amp; application development</strong><br/>
+  <img src="https://img.shields.io/badge/React-172334?style=flat-square&amp;logo=react&amp;logoColor=61dafb" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-172334?style=flat-square&amp;logo=nextdotjs&amp;logoColor=ffffff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_Native-172334?style=flat-square&amp;logo=react&amp;logoColor=61dafb" alt="React Native" />
+  <img src="https://img.shields.io/badge/Node.js-172334?style=flat-square&amp;logo=nodedotjs&amp;logoColor=8ccf7e" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-172334?style=flat-square&amp;logo=django&amp;logoColor=9ae6b4" alt="Django" />
+  <img src="https://img.shields.io/badge/Spring-172334?style=flat-square&amp;logo=spring&amp;logoColor=9ad878" alt="Spring" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-172334?style=flat-square&amp;logo=tailwindcss&amp;logoColor=38bdf8" alt="Tailwind CSS" />
+</p>
 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+<p><strong>Data, systems &amp; tooling</strong><br/>
+  <img src="https://img.shields.io/badge/MongoDB-172334?style=flat-square&amp;logo=mongodb&amp;logoColor=7edc91" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-172334?style=flat-square&amp;logo=mysql&amp;logoColor=83bce6" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-172334?style=flat-square&amp;logo=redis&amp;logoColor=ff8279" alt="Redis" />
+  <img src="https://img.shields.io/badge/Kafka-172334?style=flat-square&amp;logo=apachekafka&amp;logoColor=ffffff" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/GraphQL-172334?style=flat-square&amp;logo=graphql&amp;logoColor=f28bd6" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Prometheus-172334?style=flat-square&amp;logo=prometheus&amp;logoColor=ff9e80" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-172334?style=flat-square&amp;logo=grafana&amp;logoColor=ffb36b" alt="Grafana" />
+</p>
 
+### Beyond the code
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Jest](https://img.shields.io/badge/Jest-C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
+I'm interested in the space where good engineering meets meaningful problems: reliable systems, useful AI, developer communities, and ideas that are worth putting into the world.
 
-![Redis](https://img.shields.io/badge/redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-%23023138.svg?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098.svg?style=for-the-badge&logo=graphql&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-%230097A7.svg?style=for-the-badge&logo=websockets&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-%23FF6F00.svg?style=for-the-badge&logo=microservices&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
-# 📊 GitHub Stats :
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rushhaabhhh&theme=dark&hide_border=true" alt="GitHub Streak" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Rushhaabhhh&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushhaabhhh&theme=dark&hide_border=true&layout=compact" alt="Top Languages" />
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rushhaabhhh&theme=dark" alt="Profile Summary" />
-    </td>
-  </tr>
-</table>
-
+If you're working on something interesting, I'd love to hear about it. **[Let's connect on LinkedIn](https://www.linkedin.com/in/rushabhmistry1610)** or **[send me an email](mailto:rushabhmistry@gmail.com)**.
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushhaabhhh&theme=react-dark" alt="Contribution Graph" />
+  <a href="https://holopin.io/@rushaabhhh"><img src="https://holopin.me/rushaabhhh" alt="Rushabh's Holopin badges" /></a>
 </p>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Rushhaabhhh/Rushhaabhhh/main/dist/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Rushhaabhhh/Rushhaabhhh/main/dist/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/Rushhaabhhh/Rushhaabhhh/main/dist/github-contribution-grid-snake.svg"
-  />
-</picture>
-
-
-
-[![An image of @rushaabhhh's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rushaabhhh)](https://holopin.io/@rushaabhhh)
-
-# 🌍 Let's Connect! 
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/rushabhmistry1610"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:rushabhmistry@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://discord.com/users/rushhaabhhh"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-</div>
+<p align="center"><sub>Curious by default. Always building.</sub></p>
